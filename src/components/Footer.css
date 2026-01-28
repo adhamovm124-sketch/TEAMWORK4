@@ -1,0 +1,38 @@
+.footertext{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    border-bottom: 2px solid #2F2E34;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+.footertext img{
+    width: 30px;
+}
+.footertext h2{
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 400px;
+}
+.text{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 150px;
+    margin-bottom: 70px;
+}
+.text p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+.end h2{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+.end h3{
+    font-weight: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+}

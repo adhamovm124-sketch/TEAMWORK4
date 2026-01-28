@@ -1,0 +1,129 @@
+.vpn{
+    display: flex;
+    align-items: center;
+    margin-left: 38px;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+.vpn img{
+    width: 40px;
+    height: 40px;
+    gap: 12px;
+}
+.err{
+    display: flex;
+    align-items: center;
+}
+.tarifwr{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.tarif1{
+    width: 410px;
+    height: 622px;
+    background-color: #29282F;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+}
+.tarif2{
+    width: 412px;
+    height: 695px;
+    background-color: #29282F;
+    border: 1px solid #FFFFFF;
+    text-align: center;
+    border-radius: 10px;
+}
+.sec5 h2{
+    font-size: 70px;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 72px;
+}
+.tarif1 h1{
+    font-size: 32px;
+    margin-top: 70px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+.tarif2 h1{
+    font-size: 32px;
+    margin-top: 70px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+.tarif1 p{
+    font-size: 20px;
+    text-align: start;
+    color: #FFFFFF;
+}
+.tarif2 p{
+    font-size: 20px;
+    text-align: start;
+    color: #FFFFFF;
+}
+.choose{
+    width: 320px;
+    height: 40px;
+    background-color: #10A37F;
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+}
+.choose2{
+    width: 320px;
+    height: 40px;
+    margin-bottom: 25px;
+    color: #10A37F;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 8px;
+}
+.err p{
+    font-size: 13px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+.err{
+    display: flex;
+    gap: 16px;
+    margin-left: 40px;
+}
+.sec5{
+    margin-bottom: 112px;
+}
+.sec5 span{
+    background-color: #FFFFFF;
+    color: #10A37F;
+    font-size: 20px;
+    padding: 10px;
+    border-radius:93px ;
+    font-weight: 500;
+}
+.sec5 h3{
+    font-size: 70px;
+    text-align: center;
+    color: #FFFF;
+    margin-top: 70px;
+}
+
+
+
+
+@media(max-width:1200px){
+    .sec5 h2{
+        font-size: 40px;
+        text-align: center;
+    }
+}
+@media(max-width:480px){
+    .sec5 h2{
+        padding: 15px;
+    }
+}
